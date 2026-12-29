@@ -1,7 +1,16 @@
-# Ena’s Beauty Salon — website v2 (Next.js)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/site-ena_beauty__salon.jpg" alt="Ena’s Beauty Salon" width="100%">
+</p>
+
+<h1 align="center">Ena’s Beauty Salon</h1>
+
+<p align="center">Bilingual website for a salon in Katy, Texas</p>
+
+<p align="center">
+  <a href="https://www.enasbeautysalon.com"><b>Website</b></a>
+</p>
 
 Bilingual site: English at `/`, Spanish at `/es`. Domain: **https://enasbeautysalon.com**.
-Replaces `dist/` and the earlier `next-site/` wrapper (both kept untouched).
 
 ## Commands
 
@@ -49,3 +58,10 @@ Ena has no Google Business Profile yet, so the Reviews section is hidden. Once t
 2. Google Cloud › enable **Places API (New)** › create a key restricted to that API.
 3. Vercel env vars: `GOOGLE_PLACES_API_KEY` and `GOOGLE_PLACE_ID` (required here, to avoid matching another salon).
 4. Redeploy: the section and its menu link appear automatically, refreshed every 12 h.
+
+---
+
+<p align="center">
+  <sub>Built by <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
